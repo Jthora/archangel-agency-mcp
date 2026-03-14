@@ -66,14 +66,14 @@ Call with `context="list"` to get the full directory, or specify a key to fetch 
 
 ## x402 Payment Gate
 
-Premium tools support the [x402 protocol](https://www.x402.org) for USDC micropayments on Base. Currently inactive (all tools free). When activated:
+Premium tools are gated behind the [x402 protocol](https://www.x402.org) for USDC micropayments on Base. **Currently active.**
 
 - Payment: $0.01 USDC per premium call
 - Network: Base mainnet
 - Currency: USDC (`0x833589fCD6eDb6E08f4c7C32D4f71b1566469c3d`)
 - Protocol: HTTP 402 via x402.org facilitator
 
-To activate, set `CDP_API_KEY_ID` and `CDP_API_KEY_SECRET` as Wrangler secrets.
+To self-host with x402, set `CDP_API_KEY_ID` and `CDP_API_KEY_SECRET` as Wrangler secrets via `npx wrangler secret put`.
 
 ## Links
 

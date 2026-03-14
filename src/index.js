@@ -388,6 +388,15 @@ export default {
           repository: "https://github.com/Jthora/archangel-agency-mcp",
           tools: TOOLS.map((t) => ({ name: t.name, description: t.description })),
           transport: { type: "streamable-http", url: "https://archangel-agency-mcp.jordan-trana.workers.dev/mcp" },
+          x402: {
+            enabled: !!env.CDP_API_KEY_ID,
+            premiumTools: ["get_universal_language_briefing(full)", "get_context_jsons(specific)"],
+            price: "$0.01 USDC per call",
+            network: "base-mainnet",
+            currency: "USDC",
+            recipient: "0x6ee0db8F864A396Fcba414e82b874E790A2ab5Ce",
+            protocol: "https://www.x402.org"
+          },
         }),
         { headers: { "Content-Type": "application/json", ...CORS_HEADERS } }
       );
