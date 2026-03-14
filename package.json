@@ -1,0 +1,27 @@
+{
+  "name": "archangel-agency-mcp",
+  "version": "1.2.0",
+  "description": "MCP server for Archangel Agency — ontological research, Universal Language briefings, Context JSON frameworks, and A2A agent card. Built on Cloudflare Workers.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cloudflare-workers",
+    "ontology",
+    "universal-language",
+    "ai-alignment",
+    "context-json",
+    "a2a",
+    "x402"
+  ],
+  "author": "Jono Tho'ra <jono@archangel.agency>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jthora/archangel-agency-mcp.git"
+  }
+}

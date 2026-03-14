@@ -1,0 +1,6 @@
+name = "archangel-agency-mcp"
+main = "src/index.js"
+compatibility_date = "2026-03-13"
+
+[vars]
+SITE_URL = "https://jono.archangel.agency"
