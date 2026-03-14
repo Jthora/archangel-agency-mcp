@@ -1,2 +1,4 @@
 .wrangler/
 node_modules/
+.mcpregistry_*
+mcp-publisher

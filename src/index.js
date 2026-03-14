@@ -377,6 +377,22 @@ export default {
       );
     }
 
+    // Smithery server-card.json (/.well-known/mcp/server-card.json)
+    if (request.method === "GET" && url.pathname === "/.well-known/mcp/server-card.json") {
+      return new Response(
+        JSON.stringify({
+          name: SERVER_INFO.name,
+          version: SERVER_INFO.version,
+          description: "Universal Language briefings, FusionGirl context JSONs, service catalog, and agent metadata",
+          homepage: "https://jono.archangel.agency",
+          repository: "https://github.com/Jthora/archangel-agency-mcp",
+          tools: TOOLS.map((t) => ({ name: t.name, description: t.description })),
+          transport: { type: "streamable-http", url: "https://archangel-agency-mcp.jordan-trana.workers.dev/mcp" },
+        }),
+        { headers: { "Content-Type": "application/json", ...CORS_HEADERS } }
+      );
+    }
+
     // Health check / discovery
     if (request.method === "GET" && url.pathname === "/") {
       return new Response(
