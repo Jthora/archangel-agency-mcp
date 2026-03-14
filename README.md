@@ -4,6 +4,10 @@ MCP server for [Archangel Agency](https://jono.archangel.agency) — query ontol
 
 **Live endpoint**: `https://archangel-agency-mcp.jordan-trana.workers.dev/mcp`
 
+<a href="https://glama.ai/mcp/servers/Jthora/archangel-agency-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/Jthora/archangel-agency-mcp/badge" alt="archangel-agency-mcp MCP server" />
+</a>
+
 ## Tools
 
 | Tool | Description | Free |
