@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Jthora/archangel-agency-mcp",
   "title": "Archangel Agency MCP",
-  "description": "Universal Language briefings, FusionGirl context JSONs, service catalog, and agent metadata. x402-enabled.",
+  "description": "Universal Language briefings, FusionGirl context JSONs, service catalog, agent info. x402-enabled.",
   "repository": {
     "url": "https://github.com/Jthora/archangel-agency-mcp",
     "source": "github"
   },
-  "version": "1.2.0",
+  "version": "1.2.2",
   "remotes": [
     {
       "type": "streamable-http",
